@@ -1,7 +1,7 @@
 # hadolint global ignore=DL3008
 # kics-scan disable=fd54f200-402c-4333-a5a4-36ef6709af2f,965a08d7-ef86-4f14-8792-4a3b2098937e
 # checkov:skip=CKV_DOCKER_3
-ARG BASE_IMAGE=public.ecr.aws/ubuntu/ubuntu:24.04@sha256:b12e7dcde10cebce94273db580ab99550c8d5a2fa29d0ddd2061a90df409b265
+ARG BASE_IMAGE=public.ecr.aws/ubuntu/ubuntu:24.04@sha256:f528130bb87ae2c55775462176ce57177008b21d705c54b93964ac915db789fe
 
 FROM ghcr.io/astral-sh/uv:0.14.0@sha256:63f073253f2826c7776cfd6072c08003422c4ada0ed87c7edc734ad2358f2c7f AS uv
 
